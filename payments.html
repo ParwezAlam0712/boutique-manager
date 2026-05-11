@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Payments - Boutique Manager</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <h2>Boutique Manager</h2>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="workers.html">Workers</a>
+        <a href="work-entry.html">Add Work</a>
+        <a href="payments.html" class="active">Payments</a>
+        <a href="settings.html">Settings</a>
+
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h1>Payments</h1>
+      <p>Manage worker payments and pending balance.</p>
+
+      <form id="paymentForm" class="form-box">
+        <select id="paymentWorker" required>
+          <option value="">Select Worker</option>
+        </select>
+
+        <input type="number" id="paymentAmount" placeholder="Payment Amount" required />
+
+        <select id="paymentMode" required>
+          <option value="">Payment Mode</option>
+          <option value="Cash">Cash</option>
+          <option value="UPI">UPI</option>
+          <option value="Bank Transfer">Bank Transfer</option>
+        </select>
+
+        <input type="date" id="paymentDate" required />
+
+        <button type="submit">Add Payment</button>
+      </form>
+
+      <h2 class="section-title">Payment History</h2>
+      <div id="paymentList" class="list-box"></div>
+    </main>
+
+  </div>
+
+  <script src="js/payment.js"></script>
+</body>
+
+</html>

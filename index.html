@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Boutique Manager</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <h2>Boutique Manager</h2>
+
+      <nav>
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="workers.html">Workers</a>
+        <a href="work-entry.html">Add Work</a>
+        <a href="payments.html">Payments</a>
+        <a href="settings.html">Settings</a>
+
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h1>Dashboard</h1>
+      <p>Manage boutique workers, work entries and payments.</p>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Total Workers</h3>
+          <p id="totalWorkers">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Work Amount</h3>
+          <p id="totalWorkAmount">₹0</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Paid</h3>
+          <p id="totalPaid">₹0</p>
+        </div>
+
+        <div class="card">
+          <h3>Pending Balance</h3>
+          <p id="pendingBalance">₹0</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Pieces</h3>
+          <p id="totalPieces">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Today's Work Amount</h3>
+          <p id="todayWorkAmount">₹0</p>
+        </div>
+
+      </div>
+      <h2 class="section-title">Recent Work Activity</h2>
+
+      <div id="recentActivity" class="list-box"></div>
+    </main>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>

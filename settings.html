@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Settings - Boutique Manager</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <h2>Boutique Manager</h2>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="workers.html">Workers</a>
+        <a href="work-entry.html">Add Work</a>
+        <a href="payments.html">Payments</a>
+        <a href="settings.html" class="active">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h1>Settings</h1>
+
+      <p>Backup and restore your boutique data.</p>
+
+      <div class="form-box">
+
+        <button onclick="exportData()">
+          Export Backup
+        </button>
+
+        <input
+          type="file"
+          id="importFile"
+          accept=".json"
+        />
+
+        <button onclick="importData()">
+          Import Backup
+        </button>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/settings.js"></script>
+
+</body>
+</html>

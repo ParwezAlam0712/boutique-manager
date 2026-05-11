@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worker Profile - Boutique Manager</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>Boutique Manager</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="workers.html">Workers</a>
+                <a href="work-entry.html">Add Work</a>
+                <a href="payments.html">Payments</a>
+                <a href="settings.html">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h1>Worker Profile</h1>
+
+            <div id="workerProfile" class="list-box"></div>
+            <button onclick="downloadSalarySlip()" class="edit-btn">
+                Download Salary Slip PDF
+            </button>
+
+            <h2 class="section-title">Work History</h2>
+            <div id="profileWorkHistory" class="list-box"></div>
+
+            <h2 class="section-title">Payment History</h2>
+            <div id="profilePaymentHistory" class="list-box"></div>
+        </main>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/worker-profile.js"></script>
+</body>
+
+</html>

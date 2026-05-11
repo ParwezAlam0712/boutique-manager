@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Add Work - Boutique Manager</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>Boutique Manager</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="workers.html">Workers</a>
+                <a href="work-entry.html" class="active">Add Work</a>
+                <a href="payments.html">Payments</a>
+                <a href="settings.html">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h1>Add Work</h1>
+            <p>Add daily boutique work and calculate worker earnings.</p>
+
+            <form id="workForm" class="form-box">
+                <select id="workerSelect" required>
+                    <option value="">Select Worker</option>
+                </select>
+
+                <select id="workType" required>
+                    <option value="">Select Work Type</option>
+                    <option value="Kurti Stitching" data-rate="200">Kurti Stitching - ₹200</option>
+                    <option value="Blouse Stitching" data-rate="250">Blouse Stitching - ₹250</option>
+                    <option value="Suit Stitching" data-rate="400">Suit Stitching - ₹400</option>
+                    <option value="Alteration" data-rate="100">Alteration - ₹100</option>
+                    <option value="Finishing" data-rate="80">Finishing - ₹80</option>
+                </select>
+
+                <input type="number" id="quantity" placeholder="Quantity" required />
+
+                <input type="number" id="rate" placeholder="Rate per Piece" required />
+
+                <input type="date" id="workDate" required />
+
+                <button type="submit">Add Work</button>
+            </form>
+
+            <h2 class="section-title">Worker Account Summary</h2>
+            <input type="text" id="searchWorker" placeholder="Search Worker..." class="search-box" />
+            <div id="workerSummary" class="list-box"></div>
+
+            <h2 class="section-title">Work History</h2>
+            <div id="workList" class="list-box"></div>
+
+        </main>
+
+    </div>
+
+    <script src="js/work.js"></script>
+</body>
+
+</html>
